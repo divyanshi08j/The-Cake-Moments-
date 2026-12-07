@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cake Moments | Bakery in Indore</title>
+    <!-- Bootstrap first, then fonts, then our own style so ours wins -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="navbar-top">
+        <a class="brand" href="#home">
+            <img src="./images/logo.png" alt="The Cake Moments logo" width="52" height="52">
+            <span>The Cake Moments</span>
+        </a>
+        <button type="button" class="menu-button" id="menu-button">&#9776; Menu</button>
+        <nav class="nav-links" id="nav-links">
+            <a class="active" href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#cakes">Cakes</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero with candles that can be blown out -->
+        <section class="hero text-center" id="home">
+            <!-- Bakery decorations behind the content -->
+            <div id="decorations">
+                <span class="treat spot1">&#129473;</span>
+                <span class="treat spot2">&#127850;</span>
+                <span class="treat spot3">&#127849;</span>
+                <span class="treat spot4">&#127856;</span>
+                <span class="treat spot5">&#127827;</span>
+                <span class="treat spot6">&#127853;</span>
+                <span class="treat spot7">&#127874;</span>
+                <span class="treat spot8">&#127852;</span>
+                <span class="treat spot9">&#127850;</span>
+                <span class="treat spot10">&#129473;</span>
+                <span class="treat spot11">&#127849;</span>
+                <span class="treat spot12">&#127880;</span>
+            </div>
+            <div class="container hero-content">
+                <!-- Bakery signboard -->
+                <div class="signboard">
+                    <img src="./images/logo.png" alt="The Cake Moments logo" width="96" height="96">
+                    <h1 id="bakery-name">
+                        <span class="word-the" id="word-the">The</span>
+                        <span class="word-cake"><span class="name-icon">&#127826;</span><span id="word-cake">Cake</span><span class="name-icon">&#127874;</span></span>
+                        <span class="word-moments" id="word-moments">Moments</span>
+                    </h1>
+                    <div class="sprinkle-line" id="sprinkle-line"></div>
+                    <p class="tagline">Baked for your moments</p>
+                </div>
+                <!-- One big button: tap anywhere on the candles to blow -->
+                <button type="button" class="candle-button" id="candle-button">
+                    <span class="candle"><span class="smoke"></span><span class="flame"></span><span class="stick"></span><span class="holder"></span></span>
+                    <span class="candle"><span class="smoke"></span><span class="flame"></span><span class="stick"></span><span class="holder"></span></span>
+                    <span class="candle"><span class="smoke"></span><span class="flame"></span><span class="stick"></span><span class="holder"></span></span>
+                    <span class="candle"><span class="smoke"></span><span class="flame"></span><span class="stick"></span><span class="holder"></span></span>
+                    <span class="candle"><span class="smoke"></span><span class="flame"></span><span class="stick"></span><span class="holder"></span></span>
+                    <span class="wind" id="wind"></span>
+                </button>
+                <p id="wish-text">Lighting your candles...</p>
+                <p><span>In-house production</span> &bull; <span>100% pure veg</span> &bull; <span>Customised for you</span></p>
+                <p>Eggless cakes, cookies, breads and chocolates from Usha Nagar, Indore.</p>
+                <a class="main-button order-now" href="#contact">Order Today</a>
+                <a class="second-button" href="#cakes">See Our Cakes</a>
+            </div>
+        </section>
+        <div class="drip drip-blush"></div>
+
+        <!-- Photo slider -->
+        <section class="band tone-peach text-center">
+            <div class="container">
+                <h2>Fresh from our counter</h2>
+                <div class="slider">
+                    <img id="slide-image" src="./images/fairy-one.jpg" alt="Butterfly fairy first birthday cake">
+                    <p id="slide-caption">Butterfly fairy first birthday cake</p>
+                    <button type="button" class="small-button" id="previous-button">&#8592; Previous</button>
+                    <button type="button" class="small-button" id="next-button">Next &#8594;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="band tone-white" id="about">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-12 col-md-6">
+                        <h2>Our story</h2>
+                        <p>Every celebration has one moment everyone remembers: the cake arrives, the candles glow and someone makes a wish.</p>
+                        <p>For five years, we have baked for those moments from our shop in Usha Nagar, Indore.</p>
+                        <p>From little bento cakes to tall tiered creations, we bake in-house and every cake is eggless. Tell us your idea and we will shape the design, flavour and size around you. Breads, buns, cookies, brownies and Jain patties wait at our counter too.</p>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <img class="photo" src="./images/butterfly-tower.jpg" alt="Three-tier blue butterfly cake">
+                    </div>
+                </div>
+                <div class="row g-3 text-center">
+                    <div class="col-6 col-md-3"><article class="info-card"><h3>Made in-house</h3><p>Our cakes and bakes are prepared in our own kitchen.</p></article></div>
+                    <div class="col-6 col-md-3"><article class="info-card"><h3>100% pure veg</h3><p>Everything we make is vegetarian.</p></article></div>
+                    <div class="col-6 col-md-3"><article class="info-card"><h3>Eggless cakes</h3><p>Every cake we bake is eggless.</p></article></div>
+                    <div class="col-6 col-md-3"><article class="info-card"><h3>Made your way</h3><p>Choose the design, flavour, size and message.</p></article></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cakes by age -->
+        <section class="band tone-lavender text-center">
+            <div class="container">
+                <h2>A cake for every age</h2>
+                <p>Pick who you are celebrating.</p>
+                <div class="row g-3">
+                    <div class="col-6 col-lg-3"><article class="cake-card"><img src="./images/train-cake.jpg" alt="Blue train cake"><h3>Kids</h3><p>Trains, trucks and fairies.</p></article></div>
+                    <div class="col-6 col-lg-3"><article class="cake-card"><img src="./images/bento-girl.jpg" alt="Pink bento cake with balloons"><h3>Teens</h3><p>Cute bento cakes to share.</p></article></div>
+                    <div class="col-6 col-lg-3"><article class="cake-card"><img src="./images/butterfly-tower.jpg" alt="Blue butterfly tier cake"><h3>Grown-ups</h3><p>Tiers for big milestones.</p></article></div>
+                    <div class="col-6 col-lg-3"><article class="cake-card"><img src="./images/mothers-day.jpg" alt="Yellow rose cake"><h3>Parents and elders</h3><p>Flowers and warm wishes.</p></article></div>
+                </div>
+                <a class="main-button" href="#cakes">See All Cakes</a>
+            </div>
+        </section>
+
+        <!-- Build Your Moment -->
+        <section class="band tone-sky text-center">
+            <div class="container">
+                <h2>Build your moment</h2>
+                <p>What are you celebrating?</p>
+                <div class="choice-row" id="moment-buttons">
+                    <button type="button" class="choice active" id="moment-birthday">Birthday</button>
+                    <button type="button" class="choice" id="moment-kids">Kids' Party</button>
+                    <button type="button" class="choice" id="moment-love">Love</button>
+                    <button type="button" class="choice" id="moment-festival">Festival</button>
+                </div>
+                <div class="moment-box">
+                    <img id="moment-image" src="./images/purple-birthday.jpg" alt="Our idea for your celebration">
+                    <h3 id="moment-title">Two-tier butterfly cake</h3>
+                    <p id="moment-text">Gold edges, butterflies and a birthday topper.</p>
+                    <a class="main-button order-now" id="moment-link" href="https://wa.me/919171769458?text=Hi%2C%20I%20want%20a%20birthday%20cake">Ask on WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="band tone-blush text-center" id="cakes">
+            <div class="container">
+                <h2>Cakes and cookies</h2>
+                <p>Made in-house, 100% pure veg and customised your way. Photos come first, with cakes arranged from smallest to biggest.</p>
+                <div class="choice-row" id="filter-buttons">
+                    <button type="button" class="choice filter active" id="filter-all">All</button>
+                    <button type="button" class="choice filter" id="filter-anniversary">Anniversary</button>
+                    <button type="button" class="choice filter" id="filter-bento">Bento</button>
+                    <button type="button" class="choice filter" id="filter-tiered">Tiered</button>
+                    <button type="button" class="choice filter" id="filter-kids">Kids</button>
+                    <button type="button" class="choice filter" id="filter-krishna">Krishna</button>
+                    <button type="button" class="choice filter" id="filter-cookies">Cookies</button>
+                    <button type="button" class="choice filter" id="filter-bakery">Bread &amp; Buns</button>
+                    <button type="button" class="choice filter" id="filter-chocolate">Chocolates</button>
+                    <button type="button" class="choice filter" id="filter-special">Special</button>
+                    <button type="button" class="choice filter" id="filter-snacks">Jain Snacks</button>
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bento"><article class="cake-card"><img src="./images/bento-love.jpg" alt="Love bento cake with two bears"><h3>Love Bears Bento</h3><p>Bento size<br>From &#8377;299*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bento"><article class="cake-card"><img src="./images/bento-infinity.jpg" alt="Yellow bento cake with infinity sign"><h3>Infinity Bento</h3><p>Bento size<br>From &#8377;299*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bento"><article class="cake-card"><img src="./images/bento-elephant.jpg" alt="Blue bento cake with baby elephant"><h3>Baby Elephant Bento</h3><p>Bento size<br>From &#8377;299*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bento"><article class="cake-card"><img src="./images/bento-party.jpg" alt="Peach bento cake with party bears"><h3>Party Bears Bento</h3><p>Bento size<br>From &#8377;299*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bento"><article class="cake-card"><img src="./images/bento-tiger.jpg" alt="Green bento cake with tiger and palm trees"><h3>Jungle Tiger Bento</h3><p>Bento size<br>From &#8377;299*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bento"><article class="cake-card"><img src="./images/bento-butterfly.jpg" alt="Blue bento cake with pink butterfly"><h3>Butterfly Bento</h3><p>Bento size<br>From &#8377;299*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bento"><article class="cake-card"><img src="./images/bento-girl.jpg" alt="Pink bento cake with girl and balloons"><h3>Balloon Girl Bento</h3><p>Bento size<br>From &#8377;299*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item anniversary"><article class="cake-card"><img src="./images/anniversary-heart.jpg" alt="White anniversary cake with a gold heart"><h3>Golden Heart</h3><p>Single tier<br>From &#8377;649*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item anniversary"><article class="cake-card"><img src="./images/anniversary-couple.jpg" alt="Anniversary cake with couple silhouette and red rose"><h3>Forever Couple</h3><p>Single tier<br>From &#8377;749*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item krishna"><article class="cake-card"><img src="./images/krishna-flute.jpg" alt="Krishna cake with peacock feather"><h3>Murli Krishna</h3><p>Single tier<br>From &#8377;649*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item krishna"><article class="cake-card"><img src="./images/krishna-yashoda.jpg" alt="Krishna and Yashoda theme cake"><h3>Krishna and Yashoda</h3><p>Single tier<br>From &#8377;699*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item special"><article class="cake-card"><img src="./images/mothers-day.jpg" alt="Yellow rose cake for Mother's Day"><h3>Yellow Rose Bouquet</h3><p>Single tier<br>From &#8377;599*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item special"><article class="cake-card"><img src="./images/mom-cake.jpg" alt="Pink half cake with gold Mom lettering"><h3>Mom Butterfly Cake</h3><p>Single tier<br>From &#8377;599*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item special"><article class="cake-card"><img src="./images/choco-ball.jpg" alt="Chocolate ball cake with a pink ribbon"><h3>Choco Ball Cake</h3><p>Single tier<br>From &#8377;699*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item kids"><article class="cake-card"><img src="./images/train-cake.jpg" alt="Blue train shaped cake"><h3>Candy Train</h3><p>Single tier<br>From &#8377;999*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item kids"><article class="cake-card"><img src="./images/football.jpg" alt="Football theme fifth birthday cake"><h3>Football Champion</h3><p>Single tier<br>From &#8377;749*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item tiered"><article class="cake-card"><img src="./images/purple-birthday.jpg" alt="Purple and gold birthday cake"><h3>Purple Gold Birthday</h3><p>Two tier<br>From &#8377;1299*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item tiered"><article class="cake-card"><img src="./images/fairy-three.jpg" alt="Fairy cake for a third birthday"><h3>Fairy Number Cake</h3><p>Two tier<br>From &#8377;1399*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item tiered"><article class="cake-card"><img src="./images/pink-flower.jpg" alt="Two-tier white and pink flower cake"><h3>Pink Blossom</h3><p>Two tier<br>From &#8377;1199*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item kids"><article class="cake-card"><img src="./images/fairy-one.jpg" alt="Butterfly fairy first birthday cake"><h3>Fairy Wings</h3><p>Two tier<br>From &#8377;1499*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item kids"><article class="cake-card"><img src="./images/truck-cake.jpg" alt="Construction truck chocolate cake"><h3>Construction Site</h3><p>Two tier<br>From &#8377;1299*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item anniversary"><article class="cake-card"><img src="./images/anniversary-gold.jpg" alt="Two-tier 50th anniversary cake with hearts"><h3>Golden Jubilee Hearts</h3><p>Two tier<br>From &#8377;1499*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item anniversary"><article class="cake-card"><img src="./images/anniversary-silver.jpg" alt="Two-tier 25th anniversary cake with white roses"><h3>White Rose Silver Jubilee</h3><p>Two tier<br>From &#8377;1599*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item kids"><article class="cake-card"><img src="./images/fairy-garden.jpg" alt="Pink two-tier fairy and butterfly birthday cake"><h3>Fairy Garden</h3><p>Two tier<br>From &#8377;1599*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item tiered"><article class="cake-card"><img src="./images/butterfly-tower.jpg" alt="Three-tier blue butterfly cake"><h3>Butterfly Tower</h3><p>Three tier<br>From &#8377;1999*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item tiered"><article class="cake-card"><img src="./images/doll-tower.jpg" alt="Pink doll cake with a lit flower tier"><h3>Doll Dream Tower</h3><p>Three tier<br>From &#8377;2499*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item cookies"><article class="cake-card"><img src="./images/cookies-cherry.jpg" alt="Box of cookies topped with cherry"><h3>Cherry Cookies</h3><p>From &#8377;120 per box*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item cookies"><article class="cake-card"><img src="./images/cookies-classic.jpg" alt="Box of golden cookies"><h3>Golden Cookies</h3><p>From &#8377;120 per box*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item cookies"><article class="cake-card"><img src="./images/cookies-piped.jpg" alt="Box of piped swirl cookies"><h3>Swirl Cookies</h3><p>From &#8377;120 per box*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item chocolate"><article class="cake-card"><img src="./images/brownie.jpg" alt="Hot chocolate brownie in a cup"><h3>Hot Chocolate Brownie</h3><p>100% pure veg<br>From &#8377;79*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item chocolate"><article class="cake-card"><img src="./images/bouquet-pair.jpg" alt="Pink and blue chocolate bouquets"><h3>Chocolate Bouquet</h3><p>Customisable<br>From &#8377;199*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item chocolate"><article class="cake-card"><img src="./images/bouquet-silk.jpg" alt="Chocolate bouquet with a large chocolate bar"><h3>Silk Surprise Bouquet</h3><p>Customisable<br>From &#8377;349*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item snacks"><article class="cake-card"><h3>&#129360; Jain Patties</h3><p>Available at our counter<br>From &#8377;25 per piece*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bakery"><article class="cake-card"><h3>&#127838; White Bread</h3><p>Made in-house<br>From &#8377;35*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bakery"><article class="cake-card"><h3>&#127838; Brown Bread</h3><p>Made in-house<br>From &#8377;45*</p></article></div>
+                    <div class="col-6 col-md-4 col-lg-3 gallery-item bakery"><article class="cake-card"><h3>&#129360; Buns</h3><p>Made in-house<br>From &#8377;10 per piece*</p></article></div>
+                </div>
+
+                <h2>Starting prices</h2>
+                <p>*Sample prices, not yet confirmed by the bakery. The final price depends on customisation.</p>
+                <table class="price-table">
+                    <thead><tr><th>Item</th><th>Starting price</th></tr></thead>
+                    <tbody>
+                        <tr><td>Bento cake</td><td>&#8377;299*</td></tr>
+                        <tr><td>Single tier cake</td><td>&#8377;599*</td></tr>
+                        <tr><td>Two tier cake</td><td>&#8377;1199*</td></tr>
+                        <tr><td>Three tier cake</td><td>&#8377;1999*</td></tr>
+                        <tr><td>Cookies</td><td>&#8377;120 per box*</td></tr>
+                        <tr><td>White bread</td><td>&#8377;35*</td></tr>
+                        <tr><td>Brown bread</td><td>&#8377;45*</td></tr>
+                        <tr><td>Bun</td><td>&#8377;10 per piece*</td></tr>
+                        <tr><td>Hot chocolate brownie</td><td>&#8377;79*</td></tr>
+                        <tr><td>Chocolate bouquet</td><td>&#8377;199*</td></tr>
+                        <tr><td>Jain patties</td><td>&#8377;25 per piece*</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- How to order -->
+        <section class="band tone-white text-center" id="how">
+            <div class="container">
+                <h2>How to order</h2>
+                <p>Your cake is three easy steps away.</p>
+                <div class="row g-3">
+                    <div class="col-12 col-md-4"><article class="info-card"><h3>1. Pick a design</h3><p>Choose from our gallery or bring your own idea.</p></article></div>
+                    <div class="col-12 col-md-4"><article class="info-card"><h3>2. Message us</h3><p>Send the design, date and name on WhatsApp.</p></article></div>
+                    <div class="col-12 col-md-4"><article class="info-card"><h3>3. Confirm</h3><p>Agree the price and pickup details, then celebrate.</p></article></div>
+                </div>
+                <a class="main-button order-now" href="https://wa.me/919171769458">Start My Order</a>
+            </div>
+        </section>
+
+        <!-- Bake the order game -->
+        <section class="band tone-lavender text-center">
+            <div class="container">
+                <h2>Be our baker</h2>
+                <p>Remember the cake order, then stack the layers from bottom to top. Finish 3 orders to win a voucher.</p>
+                <div class="bake-board">
+                    <div class="tower" id="tower"></div>
+                    <div class="stand"></div>
+                </div>
+                <p id="game-text">Press start to get your first order.</p>
+                <div class="choice-row" id="flavour-row">
+                    <button type="button" class="choice flavour taste-choco" value="choco">Chocolate</button>
+                    <button type="button" class="choice flavour taste-berry" value="berry">Strawberry</button>
+                    <button type="button" class="choice flavour taste-vanilla" value="vanilla">Vanilla</button>
+                    <button type="button" class="choice flavour taste-blue" value="blue">Blueberry</button>
+                </div>
+                <button type="button" class="main-button" id="start-game">Start Baking</button>
+                <div class="voucher hidden" id="voucher">
+                    <h3>&#127881; You won!</h3>
+                    <p>Sample voucher: 10% off one cake</p>
+                    <p>Code: TCM-DEMO</p>
+                    <p>Demo only. Not valid until the bakery approves it.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Smash the choco ball game -->
+        <section class="band tone-pink text-center">
+            <div class="container">
+                <h2>Smash the choco ball</h2>
+                <p id="smash-text">Tap the ball 3 times to crack it open.</p>
+                <button type="button" class="ball-button" id="ball-button">
+                    <img id="ball-image" src="./images/choco-ball.jpg" alt="Chocolate ball cake with a pink ribbon">
+                </button>
+                <br>
+                <button type="button" class="small-button" id="reset-ball">Play again</button>
+                <a class="main-button order-now" href="https://wa.me/919171769458?text=Hi%2C%20I%20want%20a%20choco%20ball%20cake">Order a Choco Ball</a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="band tone-peach text-center" id="contact">
+            <div class="container">
+                <h2>Order your cake</h2>
+                <a class="main-button order-now" href="tel:+919171769458">Call Us: 91717 69458</a>
+                <a class="second-button" href="https://wa.me/919171769458">WhatsApp Us</a>
+
+                <!-- This form opens WhatsApp with the typed message -->
+                <form class="contact-form" action="https://wa.me/919171769458">
+                    <label for="message">Your name, cake and date</label>
+                    <input type="text" id="message" name="text" required minlength="10" maxlength="200">
+                    <button type="submit" class="main-button">Send on WhatsApp</button>
+                </form>
+
+                <h3>Visit our shop</h3>
+                <img class="shop-photo" src="./images/shop.jpg" alt="The Cake Moments shop front at night">
+                <p>Ranjeet Hanuman Road, Usha Nagar, Indore, Madhya Pradesh 452009</p>
+                <table class="price-table">
+                    <thead><tr><th>Day</th><th>Timings</th></tr></thead>
+                    <tbody><tr><td>Monday to Sunday</td><td>10:00 AM to 11:00 PM</td></tr></tbody>
+                </table>
+                <a class="second-button" href="https://maps.google.com/?cid=656860943456687814">Open Map</a>
+                <a class="second-button" href="https://www.instagram.com/_thecakemoments_">Instagram</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer text-center">
+        <img src="./images/logo.png" alt="The Cake Moments logo" width="80" height="80">
+        <p>Ranjeet Hanuman Road, Usha Nagar, Indore 452009</p>
+        <p><a href="tel:+919171769458">Call</a> | <a href="https://wa.me/919171769458">WhatsApp</a> | <a href="https://www.instagram.com/_thecakemoments_">Instagram</a></p>
+    </footer>
+
+    <!-- Big photo view -->
+    <div class="viewer hidden" id="viewer">
+        <img id="viewer-image" src="./images/doll-tower.jpg" alt="Large view of the selected cake">
+        <button type="button" class="small-button" id="close-viewer">Close</button>
+    </div>
+
+    <div class="theme-panel hidden" id="theme-panel">
+                <button type="button" class="theme-option active" id="theme-strawberry">&#127827; Strawberry Pop</button>
+                <button type="button" class="theme-option" id="theme-grape">&#127815; Grape Fizz</button>
+                <button type="button" class="theme-option" id="theme-peach">&#127825; Peach Sunrise</button>
+                <button type="button" class="theme-option" id="theme-blueberry">&#129744; Blueberry Sky</button>
+                <button type="button" class="theme-option" id="theme-choco">&#127851; Choco Delight</button>
+    </div>
+    <button type="button" class="theme-button" id="theme-button">&#127912; Pick your colour!</button>
+
+    <div class="sprinkle-box" id="sprinkle-box"></div>
+    <a class="floating-button" href="#contact">Order Today</a>
+
+    <script src="./script.js"></script>
+</body>
+</html>
